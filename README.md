@@ -8,7 +8,7 @@ Vim based development environment - used as a daily driver for TypeScript & Rust
 - [docker](https://docs.docker.com/)
 - [docker-compose](https://docs.docker.com/compose/)
 - [node](https://nodejs.org/en/)
-- [typescript)(https://www.typescriptlang.org/)
+- [typescript](https://www.typescriptlang.org/)
 - [rust](https://www.rust-lang.org/)
 - [vim-plug](https://github.com/junegunn/vim-plug)
 - [vim-editorconfig](https://github.com/editorconfig/editorconfig-vim)
