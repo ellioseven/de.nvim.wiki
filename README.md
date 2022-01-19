@@ -13,7 +13,6 @@ Vim based development environment - used as a daily driver for TypeScript & Rust
 **vim**
 
 - [plug.vim](https://github.com/junegunn/vim-plug)
-- [lightline.vim](https://github.com/itchyny/lightline.vim)
 
 **nvim**
 
@@ -21,6 +20,7 @@ Vim based development environment - used as a daily driver for TypeScript & Rust
 - [coc.nvim](https://github.com/neoclide/coc.nvim)
 - [tokyonight.nvim](https://github.com/folke/tokyonight.nvim)
 - [lightspeed.nvim](https://github.com/ggandor/lightspeed.nvim)
+- [lualine.vim](https://github.com/nvim-lualine/lualine.nvim)
 - [gitsigns.nvim](https://github.com/lewis6991/gitsigns.nvim)
 - [telescope.nvim](https://github.com/nvim-telescope/telescope.nvim)
 - [telescope-coc.nvim](https://github.com/fannheyward/telescope-coc.nvim)
