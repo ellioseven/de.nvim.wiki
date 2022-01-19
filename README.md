@@ -10,10 +10,10 @@ Vim based development environment - used as a daily driver for TypeScript & Rust
 - [node](https://nodejs.org/en/)
 - [typescript](https://www.typescriptlang.org/)
 - [rust](https://www.rust-lang.org/)
+- [rg](https://github.com/BurntSushi/ripgrep)
 
 **vim**
 
-- [rg](https://github.com/BurntSushi/ripgrep)
 - [plug.vim](https://github.com/junegunn/vim-plug)
 - [editorconfig.vim](https://github.com/editorconfig/editorconfig-vim)
 - [sensible.vim](https://github.com/tpope/vim-sensible)
