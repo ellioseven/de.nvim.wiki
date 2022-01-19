@@ -13,7 +13,6 @@ Vim based development environment - used as a daily driver for TypeScript & Rust
 **vim**
 
 - [plug.vim](https://github.com/junegunn/vim-plug)
-- [editorconfig.vim](https://github.com/editorconfig/editorconfig-vim)
 - [sensible.vim](https://github.com/tpope/vim-sensible)
 - [lightline.vim](https://github.com/itchyny/lightline.vim)
 
