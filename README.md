@@ -10,17 +10,24 @@ Vim based development environment - used as a daily driver for TypeScript & Rust
 - [node](https://nodejs.org/en/)
 - [typescript](https://www.typescriptlang.org/)
 - [rust](https://www.rust-lang.org/)
-- [vim-plug](https://github.com/junegunn/vim-plug)
-- [vim-editorconfig](https://github.com/editorconfig/editorconfig-vim)
-- [vim-sensible](https://github.com/tpope/vim-sensible)
-- [nvim-tree](https://github.com/kyazdani42/nvim-tree.lua)
-- [vim-lightline](https://github.com/itchyny/lightline.vim)
-- [vim-coc](https://github.com/neoclide/coc.nvim)
-- [vim-fzf](https://github.com/junegunn/fzf.vim)
-- [vim-coc-fzf](https://github.com/neoclide/coc.nvim)
-- [vim-tokyonight](https://github.com/folke/tokyonight.nvim)
-- [lightspeed.nvim](https://github.com/ggandor/lightspeed.nvim)
+
+**vim**
+
 - [rg](https://github.com/BurntSushi/ripgrep)
+- [plug.vim](https://github.com/junegunn/vim-plug)
+- [editorconfig.vim](https://github.com/editorconfig/editorconfig-vim)
+- [sensible.vim](https://github.com/tpope/vim-sensible)
+- [lightline.vim](https://github.com/itchyny/lightline.vim)
+- [fzf.vim](https://github.com/junegunn/fzf.vim)
+- [coc-fzf.vim](https://github.com/antoinemadec/coc-fzf)
+
+**nvim**
+
+- [tree.nvim](https://github.com/kyazdani42/nvim-tree.lua)
+- [coc.nvim](https://github.com/neoclide/coc.nvim)
+- [tokyonight.nvim](https://github.com/folke/tokyonight.nvim)
+- [lightspeed.nvim](https://github.com/ggandor/lightspeed.nvim)
+- [gitsigns.nvim](https://github.com/lewis6991/gitsigns.nvim)
 
 # Cheat Sheet
 
