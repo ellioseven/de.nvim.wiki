@@ -17,7 +17,6 @@ Vim based development environment - used as a daily driver for TypeScript & Rust
 **nvim**
 
 - [tokyonight.nvim](https://github.com/folke/tokyonight.nvim)
-
 - [coc.nvim](https://github.com/neoclide/coc.nvim)
 - [telescope.nvim](https://github.com/nvim-telescope/telescope.nvim)
 - [telescope-coc.nvim](https://github.com/fannheyward/telescope-coc.nvim)
