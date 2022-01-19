@@ -27,6 +27,6 @@ Vim based development environment - used as a daily driver for TypeScript & Rust
 - [lightspeed.nvim](https://github.com/ggandor/lightspeed.nvim)
 - [gitsigns.nvim](https://github.com/lewis6991/gitsigns.nvim)
 
-# Cheat Sheet
+## Cheat Sheet
 
 `@todo`
