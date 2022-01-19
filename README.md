@@ -16,15 +16,16 @@ Vim based development environment - used as a daily driver for TypeScript & Rust
 
 **nvim**
 
-- [tree.nvim](https://github.com/kyazdani42/nvim-tree.lua)
-- [coc.nvim](https://github.com/neoclide/coc.nvim)
 - [tokyonight.nvim](https://github.com/folke/tokyonight.nvim)
-- [lightspeed.nvim](https://github.com/ggandor/lightspeed.nvim)
-- [lualine.vim](https://github.com/nvim-lualine/lualine.nvim)
-- [gitsigns.nvim](https://github.com/lewis6991/gitsigns.nvim)
+
+- [coc.nvim](https://github.com/neoclide/coc.nvim)
 - [telescope.nvim](https://github.com/nvim-telescope/telescope.nvim)
 - [telescope-coc.nvim](https://github.com/fannheyward/telescope-coc.nvim)
 - [telescope-fzf.nvim](https://github.com/nvim-telescope/telescope-fzf-native.nvim)
+- [lualine.vim](https://github.com/nvim-lualine/lualine.nvim)
+- [tree.nvim](https://github.com/kyazdani42/nvim-tree.lua)
+- [lightspeed.nvim](https://github.com/ggandor/lightspeed.nvim)
+- [gitsigns.nvim](https://github.com/lewis6991/gitsigns.nvim)
 
 ## Cheat Sheet
 
