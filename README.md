@@ -19,6 +19,7 @@ Vim based development environment - used as a daily driver for TypeScript & Rust
 - [vim-fzf](https://github.com/junegunn/fzf.vim)
 - [vim-coc-fzf](https://github.com/neoclide/coc.nvim)
 - [vim-tokyonight](https://github.com/folke/tokyonight.nvim)
+- [lightspeed.nvim](https://github.com/ggandor/lightspeed.nvim)
 - [rg](https://github.com/BurntSushi/ripgrep)
 
 # Cheat Sheet
