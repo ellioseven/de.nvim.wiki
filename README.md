@@ -30,3 +30,7 @@ Vim based development environment - used as a daily driver for TypeScript & Rust
 ## Cheat Sheet
 
 `@todo`
+
+## Notes
+
+- ITerm: Ensure `option` is mapped to `ESC+`
