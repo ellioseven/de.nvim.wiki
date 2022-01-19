@@ -34,3 +34,8 @@ Vim based development environment - used as a daily driver for TypeScript & Rust
 ## Notes
 
 - ITerm: Ensure `option` is mapped to `ESC+`
+
+## Articles
+
+- [Find and replace multiple files](https://www.reddit.com/r/vim/comments/n8x2xr/til_find_and_replace_multiple_files_with_and/)
+- [Lists, Vim and You](https://thoughtbot.com/blog/lists-vim-and-you)
