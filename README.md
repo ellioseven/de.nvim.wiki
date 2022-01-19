@@ -16,8 +16,6 @@ Vim based development environment - used as a daily driver for TypeScript & Rust
 - [editorconfig.vim](https://github.com/editorconfig/editorconfig-vim)
 - [sensible.vim](https://github.com/tpope/vim-sensible)
 - [lightline.vim](https://github.com/itchyny/lightline.vim)
-- [fzf.vim](https://github.com/junegunn/fzf.vim)
-- [coc-fzf.vim](https://github.com/antoinemadec/coc-fzf)
 
 **nvim**
 
@@ -26,6 +24,9 @@ Vim based development environment - used as a daily driver for TypeScript & Rust
 - [tokyonight.nvim](https://github.com/folke/tokyonight.nvim)
 - [lightspeed.nvim](https://github.com/ggandor/lightspeed.nvim)
 - [gitsigns.nvim](https://github.com/lewis6991/gitsigns.nvim)
+- [telescope.nvim](https://github.com/nvim-telescope/telescope.nvim)
+- [telescope-coc.nvim](https://github.com/fannheyward/telescope-coc.nvim)
+- [telescope-fzf.nvim](https://github.com/nvim-telescope/telescope-fzf-native.nvim)
 
 ## Cheat Sheet
 
