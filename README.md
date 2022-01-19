@@ -1,8 +1,6 @@
-# Overview
-
 Vim based development environment - used as a daily driver for TypeScript & Rust development.
 
-# Dependencies
+## Dependencies
 
 - [neovim](https://neovim.io/)
 - [docker](https://docs.docker.com/)
