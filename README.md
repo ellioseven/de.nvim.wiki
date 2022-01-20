@@ -29,7 +29,7 @@ Vim based development environment - used as a daily driver for TypeScript & Rust
 
 ## Notes
 
-- ITerm: Ensure `option` is mapped to `ESC+`
+- iTerm2: Ensure `option` is mapped to `ESC+`
 
 ## Articles
 
