@@ -10,12 +10,9 @@ Vim based development environment - used as a daily driver for TypeScript & Rust
 - [rust](https://www.rust-lang.org/)
 - [rg](https://github.com/BurntSushi/ripgrep)
 
-**vim**
-
-- [plug.vim](https://github.com/junegunn/vim-plug)
-
 **nvim**
 
+- [packer.nvim](https://github.com/wbthomason/packer.nvim)
 - [tokyonight.nvim](https://github.com/folke/tokyonight.nvim)
 - [coc.nvim](https://github.com/neoclide/coc.nvim)
 - [telescope.nvim](https://github.com/nvim-telescope/telescope.nvim)
