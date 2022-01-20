@@ -30,6 +30,9 @@ Vim based development environment - used as a daily driver for TypeScript & Rust
 ## Notes
 
 - iTerm2: Ensure `option` is mapped to `ESC+`
+- Interactive search & replace:
+  - Use `telescope` to search to quick list (`TAB`)
+  - Use `cfdo` to run search replace on quick list (`%s/<search>/<replace>/gc`)
 
 ## Articles
 
