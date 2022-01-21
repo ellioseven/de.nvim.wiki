@@ -38,6 +38,9 @@ Vim based development environment - used as a daily driver for TypeScript & Rust
 - `<leader>do`: show documentation
 - `<leader>ou`: show outline
 - `<leader>fo`: fold
+- `<leader>ff`: find files
+- `<leader>fg`: search files
+- `<leader>fb`: buffers
 - `:bp`: previous buffer
 
 ## Notes
