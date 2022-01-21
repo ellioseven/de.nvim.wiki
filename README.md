@@ -26,7 +26,12 @@ Vim based development environment - used as a daily driver for TypeScript & Rust
 
 ## Cheat Sheet
 
-`@todo`
+- `<leader>d`: diagnostics
+- `<leader>r`: references
+- `<leader>gd`: go to definition
+- `<leader>gt`: go to type definition
+- `<leader>gi`: go to implementation
+- `:bp`: previous buffer
 
 ## Notes
 
