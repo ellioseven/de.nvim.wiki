@@ -55,3 +55,7 @@ Vim based development environment - used as a daily driver for TypeScript & Rust
 
 - [Find and replace multiple files](https://www.reddit.com/r/vim/comments/n8x2xr/til_find_and_replace_multiple_files_with_and/)
 - [Lists, Vim and You](https://thoughtbot.com/blog/lists-vim-and-you)
+
+## Common Problems
+
+- Problems installing packages? Remove config/nvim/plugin/packer_compiled.lua
