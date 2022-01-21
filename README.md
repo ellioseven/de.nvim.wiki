@@ -23,6 +23,7 @@ Vim based development environment - used as a daily driver for TypeScript & Rust
 - [lightspeed.nvim](https://github.com/ggandor/lightspeed.nvim)
 - [gitsigns.nvim](https://github.com/lewis6991/gitsigns.nvim)
 - [which-key.nvim](https://github.com/folke/which-key.nvim)
+- [indent-blankline.nvim](https://github.com/lukas-reineke/indent-blankline.nvim)
 
 ## Cheat Sheet
 
