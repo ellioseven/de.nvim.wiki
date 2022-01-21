@@ -58,4 +58,4 @@ Vim based development environment - used as a daily driver for TypeScript & Rust
 
 ## Common Problems
 
-- Problems installing packages? Remove config/nvim/plugin/packer_compiled.lua
+- Problems installing packages? Remove `config/nvim/plugin/packer_compiled.lua`
