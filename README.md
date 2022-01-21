@@ -36,6 +36,7 @@ Vim based development environment - used as a daily driver for TypeScript & Rust
 - `<leader>rn`: rename
 - `<leader>ca`: code action on selected
 - `<leader>do`: show documentation
+- `<leader>ou`: show outline
 - `:bp`: previous buffer
 
 ## Notes
