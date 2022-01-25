@@ -48,6 +48,7 @@ Vim based development environment - used as a daily driver for TypeScript & Rust
 - `<leader>zm`: zen mode
 - `<leader>s`: lightspeed forward
 - `<leader>S`: lightspeed backward
+- `<leader>li`: ESLint Fix
 - `:bp`: previous buffer
 
 ## Notes
