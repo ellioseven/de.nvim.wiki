@@ -28,42 +28,42 @@ Vim based development environment - used as a daily driver for TypeScript & Rust
 
 ## Cheat Sheet
 
-- `<leader>di`: diagnostics
-- `<leader>dn`: diagnostics next
-- `<leader>dp`: diagnostics previous
-- `<leader>re`: references
-- `<leader>gd`: go to definition
-- `<leader>gt`: go to type definition
-- `<leader>gi`: go to implementation
-- `<leader>rn`: rename
-- `<leader>ca`: code action on selected
-- `<leader>do`: show documentation
-- `<leader>ou`: show outline
-- `<leader>fo`: fold
-- `<leader>ff`: find files
-- `<leader>fg`: find changed files in git HEAD
+- `<leader>di` diagnostics
+- `<leader>dn` diagnostics next
+- `<leader>dp` diagnostics previous
+- `<leader>re` references
+- `<leader>gd` go to definition
+- `<leader>gt` go to type definition
+- `<leader>gi` go to implementation
+- `<leader>rn` rename
+- `<leader>ca` code action on selected
+- `<leader>do` show documentation
+- `<leader>ou` show outline
+- `<leader>fo` fold
+- `<leader>ff` find files
+- `<leader>fg` find changed files in git HEAD
 - `<leader>fsf`: search in files
-- `<leader>fsb`: search in buffer
-- `<leader>fwf`: search cursor word in files
-- `<leader>fb`: buffers
-- `<leader>zm`: zen mode
-- `<leader>s`: lightspeed forward
-- `<leader>S`: lightspeed backward
-- `<leader>li`: ESLint Fix
-- `:bp`: previous buffer
+- `<leader>fsb` search in buffer
+- `<leader>fwf` search cursor word in files
+- `<leader>fb` buffers
+- `<leader>zm` zen mode
+- `<leader>s` lightspeed forward
+- `<leader>S` lightspeed backward
+- `<leader>li` ESLint Fix
+- `:bp` previous buffer
 
 **Git:**
 
-- `<leader>hf`: Next hunk
-- `<leader>hb`: Previous hunk
-- `<leader>hs`: Stage hunk
-- `<leader>hu`: Undo stage hunk
-- `<leader>hr`: Reset (hard) hunk
-- `<leader>hS`: Stage buffer
-- `<leader>hR`: Reset (hard) buffer
-- `<leader>hp`: Preview hunk
-- `<leader>hd`: Diff HEAD
-- `:HD <base>`: Diff base, eg: branch, commit, etc.
+- `<leader>hf` next hunk
+- `<leader>hb` previous hunk
+- `<leader>hs` stage hunk
+- `<leader>hu` undo stage hunk
+- `<leader>hr` reset (hard) hunk
+- `<leader>hS` stage buffer
+- `<leader>hR` reset (hard) buffer
+- `<leader>hp` preview hunk
+- `<leader>hd` diff HEAD
+- `:HD <base>` diff base, eg: branch, commit, etc.
 
 ## Notes
 
