@@ -52,6 +52,18 @@ Vim based development environment - used as a daily driver for TypeScript & Rust
 - `<leader>li`: ESLint Fix
 - `:bp`: previous buffer
 
+**Git:**
+
+- `<leader>hf`: Next hunk
+- `<leader>hb`: Previous hunk
+- `<leader>hs`: Stage hunk
+- `<leader>hu`: Undo stage hunk
+- `<leader>hr`: Reset (hard) hunk
+- `<leader>hS`: Stage buffer
+- `<leader>hR`: Reset (hard) buffer
+- `<leader>hp`: Preview hunk
+- `<leader>hd`: Diff
+
 ## Notes
 
 - iTerm2: Ensure `option` is mapped to `ESC+`
