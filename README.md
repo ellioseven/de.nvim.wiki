@@ -63,6 +63,7 @@ Vim based development environment - used as a daily driver for TypeScript & Rust
 - `<leader>hR`: Reset (hard) buffer
 - `<leader>hp`: Preview hunk
 - `<leader>hd`: Diff HEAD
+- `:HD <base>`: Diff base, eg: branch, commit, etc.
 
 ## Notes
 
