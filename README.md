@@ -65,6 +65,23 @@ Vim based development environment - used as a daily driver for TypeScript & Rust
 - `<leader>hd` diff HEAD
 - `:HD <base>` diff base, eg: branch, commit, etc.
 
+**Sidebar:**
+
+- `a`: add
+- `r`: rename
+- `x`: cut
+- `c`: copy
+- `Y`: copy relative path
+- `gy`: copy absolute path
+- `p`: paste
+- `d`: delete
+- `<C-v>`: open via vertical split
+- `<C-x>`: open via horizontal split
+- `<C-x>`: open in tab
+- `<Tab>`: preview
+- `I`: toggle hidden
+- `R`: refresh
+
 ## Notes
 
 - iTerm2: Ensure `option` is mapped to `ESC+`
