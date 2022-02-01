@@ -35,11 +35,11 @@ Vim based development environment - used as a daily driver for TypeScript & Rust
 - [editing](https://github.com/ibhagwan/vim-cheatsheet#editing)
 - [files & windows](https://github.com/ibhagwan/vim-cheatsheet#files-and-windows)
 - [tabs](https://github.com/ibhagwan/vim-cheatsheet#tabs)
-- [folding])(https://github.com/ibhagwan/vim-cheatsheet#folding)
+- [folding](https://github.com/ibhagwan/vim-cheatsheet#folding)
 
 **Modes:**
 
-- [insert](https://github.com/ibhagwan/vim-cheatsheet#visual-mode)
+- [insert](https://github.com/ibhagwan/vim-cheatsheet#insert-mode)
 - [visual](https://github.com/ibhagwan/vim-cheatsheet#visual-mode)
 - `[c] <c-b>` go to front
 - `[c] <c-e>` go to back
