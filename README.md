@@ -25,6 +25,7 @@ Vim based development environment - used as a daily driver for TypeScript & Rust
 - [which-key.nvim](https://github.com/folke/which-key.nvim)
 - [indent-blankline.nvim](https://github.com/lukas-reineke/indent-blankline.nvim)
 - [zen-mode.nvim](https://github.com/folke/zen-mode.nvim)
+- [diffview.nvim](https://github.com/sindrets/diffview.nvim#configuration)
 
 ## Cheat Sheet
 
