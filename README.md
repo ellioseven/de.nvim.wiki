@@ -75,20 +75,7 @@ See [`diffview.nvim`](https://github.com/sindrets/diffview.nvim#configuration) f
 
 **Sidebar:**
 
-- `a`: add
-- `r`: rename
-- `x`: cut
-- `c`: copy
-- `Y`: copy relative path
-- `gy`: copy absolute path
-- `p`: paste
-- `d`: delete
-- `<C-v>`: open via vertical split
-- `<C-x>`: open via horizontal split
-- `<C-x>`: open in tab
-- `<Tab>`: preview
-- `I`: toggle hidden
-- `R`: refresh
+See [defaults](https://github.com/kyazdani42/nvim-tree.lua#keybindings)
 
 ## Notes
 
