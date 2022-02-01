@@ -117,10 +117,22 @@ See [defaults](https://github.com/kyazdani42/nvim-tree.lua#keybindings)
 
 ## Notes
 
-- iTerm2: Ensure `option` is mapped to `ESC+`
+**iTerm2:**
+
+- Ensure `option` is mapped to `ESC+`
+
+**Search:**
+
 - Interactive search & replace:
   - Use `telescope` to search to quick list (`TAB`)
   - Use `:cfdo` to run search replace on quick list (`%s/<search>/<replace>/gc`)
+
+**Scratch File:**
+
+- Create a new scratch file:
+  - Use `:enew` to create a new buffer
+  - Use `:bufdo setlocal filetype=typescript` to set file type
+  - use `:write <path>` to save the buffer
 
 ## Articles
 
