@@ -77,8 +77,10 @@ Vim based development environment - used as a daily driver for TypeScript & Rust
 
 - [files & windows](https://github.com/ibhagwan/vim-cheatsheet#files-and-windows)
 - [tabs](https://github.com/ibhagwan/vim-cheatsheet#tabs)
-- `<leader>fb` buffers
 - `:bp` previous buffer
+- `:bn` next buffer
+- `:qall!` close vim
+- `<leader>fb` buffers
 
 **Git:**
 
