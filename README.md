@@ -29,9 +29,22 @@ Vim based development environment - used as a daily driver for TypeScript & Rust
 
 ## Cheat Sheet
 
-**Editing:**
+**General:**
 
-See [`ibhagwan/vim-cheatsheet`](https://github.com/ibhagwan/vim-cheatsheet#editing)
+- [movement](https://github.com/ibhagwan/vim-cheatsheet#navigation)
+- [editing](https://github.com/ibhagwan/vim-cheatsheet#editing)
+- [files & windows](https://github.com/ibhagwan/vim-cheatsheet#files-and-windows)
+- [tabs](https://github.com/ibhagwan/vim-cheatsheet#tabs)
+- [folding])(https://github.com/ibhagwan/vim-cheatsheet#folding)
+
+**Modes:**
+
+- [insert](https://github.com/ibhagwan/vim-cheatsheet#visual-mode)
+- [visual](https://github.com/ibhagwan/vim-cheatsheet#visual-mode)
+- `[c] <c-b>` go to front
+- `[c] <c-e>` go to back
+- `[c] <c-w>` delete word under cursor
+- `[c] <c-u>` delete from cursor to front
 
 **IntelliSense:**
 
