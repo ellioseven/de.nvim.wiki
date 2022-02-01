@@ -67,7 +67,7 @@ Vim based development environment - used as a daily driver for TypeScript & Rust
 
 **Diff:**
 
-See `[diffview.nvim](https://github.com/sindrets/diffview.nvim#configuration)` for defaults.
+See [`diffview.nvim`](https://github.com/sindrets/diffview.nvim#configuration) for defaults.
 
 - `<leader>dvc` close diff view
 - `<leader>dvf` toggle diff view filges
