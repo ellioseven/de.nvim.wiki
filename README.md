@@ -123,9 +123,10 @@ See [defaults](https://github.com/kyazdani42/nvim-tree.lua#keybindings)
 
 **Search:**
 
-- Interactive search & replace:
-  - Use `telescope` to search to quick list (`TAB` + `<m-q>`)
-  - Use `:cfdo` to run search replace on quick list (`%s/<search>/<replace>/gc`)
+Interactive search & replace:
+
+- Use `telescope` to search to quick list (`TAB` + `<m-q>`)
+- Use `:cfdo` to run search replace on quick list (`%s/<search>/<replace>/gc`)
 
 **Buffers:**
 
