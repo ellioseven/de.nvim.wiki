@@ -29,6 +29,8 @@ Vim based development environment - used as a daily driver for TypeScript & Rust
 
 ## Cheat Sheet
 
+**Intellisense:**
+
 - `<leader>di` diagnostics
 - `<leader>dn` diagnostics next
 - `<leader>dp` diagnostics previous
@@ -41,17 +43,24 @@ Vim based development environment - used as a daily driver for TypeScript & Rust
 - `<leader>do` show documentation
 - `<leader>ou` show outline
 - `<leader>fo` fold
+
+**Jump:**
+
+- `<leader>s` lightspeed forward
+- `<leader>S` lightspeed backward
+
+**Search:**
+
 - `<leader>ff` find files
 - `<leader>fg` find changed files in git HEAD
 - `<leader>fsf` search in files
 - `<leader>fsb` search in buffer
 - `<leader>fwf` search cursor word in files
 - `<leader>fgs` find in changed files
+
+**Buffers:**
+
 - `<leader>fb` buffers
-- `<leader>zm` zen mode
-- `<leader>s` lightspeed forward
-- `<leader>S` lightspeed backward
-- `<leader>li` ESLint Fix
 - `:bp` previous buffer
 
 **Git:**
@@ -82,6 +91,11 @@ See [defaults](https://github.com/kyazdani42/nvim-tree.lua#keybindings)
 
 - `m{key}` create mark
 - `<leader>mk` show marks
+
+**Various:**
+
+- `<leader>zm` zen mode
+- `<leader>li` ESLint Fix
 
 ## Notes
 
