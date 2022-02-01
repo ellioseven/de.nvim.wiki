@@ -43,9 +43,10 @@ Vim based development environment - used as a daily driver for TypeScript & Rust
 - `<leader>fo` fold
 - `<leader>ff` find files
 - `<leader>fg` find changed files in git HEAD
-- `<leader>fsf`: search in files
+- `<leader>fsf` search in files
 - `<leader>fsb` search in buffer
 - `<leader>fwf` search cursor word in files
+- `<leader>fgs` find in changed files
 - `<leader>fb` buffers
 - `<leader>zm` zen mode
 - `<leader>s` lightspeed forward
@@ -76,6 +77,11 @@ See [`diffview.nvim`](https://github.com/sindrets/diffview.nvim#configuration) f
 **Sidebar:**
 
 See [defaults](https://github.com/kyazdani42/nvim-tree.lua#keybindings)
+
+**Marks:**
+
+- `m{key}` create mark
+- `<leader>mk` show marks
 
 ## Notes
 
