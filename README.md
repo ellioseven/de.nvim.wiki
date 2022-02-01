@@ -29,7 +29,7 @@ Vim based development environment - used as a daily driver for TypeScript & Rust
 
 ## Cheat Sheet
 
-**Intellisense:**
+**IntelliSense:**
 
 - `<leader>di` diagnostics
 - `<leader>dn` diagnostics next
