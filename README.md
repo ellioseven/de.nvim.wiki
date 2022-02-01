@@ -63,14 +63,13 @@ Vim based development environment - used as a daily driver for TypeScript & Rust
 - `<leader>hS` stage buffer
 - `<leader>hR` reset (hard) buffer
 - `<leader>hp` preview hunk
-- `<leader>hd` diff HEAD
 
 **Diff:**
 
 See [`diffview.nvim`](https://github.com/sindrets/diffview.nvim#configuration) for defaults.
 
 - `<leader>dvc` close diff view
-- `<leader>dvf` toggle diff view filges
+- `<leader>dvf` toggle diff view files
 - `:DV <ref>` open diff, [DiffviewOpen](https://github.com/sindrets/diffview.nvim#usage) alias
 - `:DVF <path>` open file diff history, [DiffviewFileHistory](https://github.com/sindrets/diffview.nvim#usage) alias
 
