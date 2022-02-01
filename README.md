@@ -33,8 +33,6 @@ Vim based development environment - used as a daily driver for TypeScript & Rust
 
 - [movement](https://github.com/ibhagwan/vim-cheatsheet#navigation)
 - [editing](https://github.com/ibhagwan/vim-cheatsheet#editing)
-- [files & windows](https://github.com/ibhagwan/vim-cheatsheet#files-and-windows)
-- [tabs](https://github.com/ibhagwan/vim-cheatsheet#tabs)
 - [folding](https://github.com/ibhagwan/vim-cheatsheet#folding)
 
 **Modes:**
@@ -75,8 +73,10 @@ Vim based development environment - used as a daily driver for TypeScript & Rust
 - `<leader>fwf` search cursor word in files
 - `<leader>fgs` find in changed files
 
-**Buffers:**
+**Windows, Tabs & Buffers:**
 
+- [files & windows](https://github.com/ibhagwan/vim-cheatsheet#files-and-windows)
+- [tabs](https://github.com/ibhagwan/vim-cheatsheet#tabs)
 - `<leader>fb` buffers
 - `:bp` previous buffer
 
