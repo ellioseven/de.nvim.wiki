@@ -94,6 +94,7 @@ See [defaults](https://github.com/kyazdani42/nvim-tree.lua#keybindings)
 
 **Various:**
 
+- `<leader>sp` show spelling corrections
 - `<leader>zm` zen mode
 - `<leader>li` ESLint Fix
 
