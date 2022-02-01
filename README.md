@@ -29,6 +29,10 @@ Vim based development environment - used as a daily driver for TypeScript & Rust
 
 ## Cheat Sheet
 
+**Editing:**
+
+See [`ibhagwan/vim-cheatsheet`](https://github.com/ibhagwan/vim-cheatsheet#editing)
+
 **IntelliSense:**
 
 - `<leader>di` diagnostics
