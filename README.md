@@ -127,12 +127,20 @@ See [defaults](https://github.com/kyazdani42/nvim-tree.lua#keybindings)
   - Use `telescope` to search to quick list (`TAB` + `<m-q>`)
   - Use `:cfdo` to run search replace on quick list (`%s/<search>/<replace>/gc`)
 
-**Scratch File:**
+**Buffers:**
 
-- Create a new scratch file:
-  - Use `:enew` to create a new buffer
-  - Use `:bufdo setlocal filetype=typescript` to set file type
-  - use `:write <path>` to save the buffer
+Create a new scratch file:
+
+- Use `:enew` to create a new buffer
+- Use `:bufdo setlocal filetype=typescript` to set file type
+- use `:write <path>` to save the buffer
+
+Close selected buffers:
+
+- Use `<leader>fb` to show open buffers
+- Use `TAB` to select buffers
+- Use `<m-q>` to send buffers to quickfix list
+- Use `:cfdo bd | b 1` to close buffers
 
 ## Articles
 
