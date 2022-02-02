@@ -51,13 +51,16 @@ Vim based development environment - used as a daily driver for TypeScript & Rust
 - `<leader>dp` diagnostics previous
 - `<leader>re` references
 - `<leader>gd` go to definition
+- `<leader>de` definitions
 - `<leader>gt` go to type definition
 - `<leader>gi` go to implementation
+- `<leader>im` implementations
 - `<leader>rn` rename
 - `<leader>ca` code action on selected
 - `<leader>do` show documentation
 - `<leader>ou` show outline
 - `<leader>fo` fold
+- `<leader>sy` symbols
 
 **Jump:**
 
