@@ -127,12 +127,10 @@ General:
 
 Copy & paste:
 
-```
-:IndentBlanklineToggle
-option+command mouse selection
-command+c
-command+v
-```
+- Use `:IndentBlanklineToggle` to disable whitespace marks
+- Use `option+command` with mouse drag to make selection
+- Use `command+c` to copy
+- Use `command+v` to paste
 
 **Search:**
 
