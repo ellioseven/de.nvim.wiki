@@ -67,11 +67,10 @@ Vim based development environment - used as a daily driver for TypeScript & Rust
 **Search:**
 
 - `<leader>ff` find files
-- `<leader>fg` find changed files in git HEAD
 - `<leader>fsf` search in files
 - `<leader>fsb` search in buffer
 - `<leader>fwf` search cursor word in files
-- `<leader>fgs` find in changed files
+- `<leader>fgs` find changed files in `HEAD`
 
 **Windows, Tabs & Buffers:**
 
