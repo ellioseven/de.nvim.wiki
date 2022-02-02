@@ -127,10 +127,12 @@ General:
 
 Copy & paste:
 
-`:IndentBlanklineToggle`
-`option + command` mouse selection
-`command c`
-`command v`
+```
+:IndentBlanklineToggle
+option+command mouse selection
+command+c
+command+v
+```
 
 **Search:**
 
