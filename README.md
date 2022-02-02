@@ -83,6 +83,7 @@ Vim based development environment - used as a daily driver for TypeScript & Rust
 - `:bn` next buffer
 - `:qall!` close vim
 - `<leader>fb` buffers
+- `<c-g>` show current file name
 
 **Git:**
 
