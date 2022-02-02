@@ -121,7 +121,16 @@ See [defaults](https://github.com/kyazdani42/nvim-tree.lua#keybindings)
 
 **iTerm2:**
 
+General:
+
 - Ensure `option` is mapped to `ESC+`
+
+Copy & paste:
+
+`:IndentBlanklineToggle`
+`option + command` mouse selection
+`command c`
+`command v`
 
 **Search:**
 
