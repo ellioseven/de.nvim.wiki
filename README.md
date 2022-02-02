@@ -101,6 +101,7 @@ See [`diffview.nvim`](https://github.com/sindrets/diffview.nvim#configuration) f
 - `<leader>dvf` toggle diff view files
 - `:DV <ref>` open diff, [DiffviewOpen](https://github.com/sindrets/diffview.nvim#usage) alias
 - `:DVF <path>` open file diff history, [DiffviewFileHistory](https://github.com/sindrets/diffview.nvim#usage) alias
+- `:DV <branch>...HEAD` open diff, compare `<branch>` with `HEAD`
 
 **Sidebar:**
 
