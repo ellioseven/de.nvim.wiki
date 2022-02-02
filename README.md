@@ -65,6 +65,7 @@ Vim based development environment - used as a daily driver for TypeScript & Rust
 - `<leader>ou` show outline
 - `<leader>fo` fold
 - `<leader>sy` symbols
+- `<leader>cl` codelens action
 
 **Jump:**
 
