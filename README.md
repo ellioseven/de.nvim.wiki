@@ -2,9 +2,12 @@ Vim based development environment - used as a daily driver for TypeScript & Rust
 
 ## Dependencies
 
-- [neovim](https://neovim.io/)
 - [docker](https://docs.docker.com/)
 - [docker-compose](https://docs.docker.com/compose/)
+
+## Bundled
+
+- [neovim](https://neovim.io/)
 - [node](https://nodejs.org/en/)
 - [typescript](https://www.typescriptlang.org/)
 - [rust](https://www.rust-lang.org/)
@@ -26,6 +29,7 @@ Vim based development environment - used as a daily driver for TypeScript & Rust
 - [indent-blankline.nvim](https://github.com/lukas-reineke/indent-blankline.nvim)
 - [zen-mode.nvim](https://github.com/folke/zen-mode.nvim)
 - [diffview.nvim](https://github.com/sindrets/diffview.nvim#configuration)
+- [autopairs.nvim](https://github.com/windwp/nvim-autopairs)
 
 ## Cheat Sheet
 
